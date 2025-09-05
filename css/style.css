@@ -1,0 +1,339 @@
+/* Importing Google Quicksand Font Style */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&family=Quicksand:wght@300..700&display=swap');
+
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+
+body {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* NAVBAR CSS STYLING */
+.nav-link{
+    color: #292929;
+    
+    font-weight: 700;
+}
+
+
+
+/* HOME CSS STYLING */
+
+.home-heading {
+    /* font-size: 3rem; */
+    font-weight: 700;
+    color:  #CADCAE;;
+}
+
+.home-subheading {
+    /* font-size: 1.5rem; */
+    font-weight: 500;
+    color:  #CADCAE;
+}
+
+.home-content{
+    font-size: 1.1rem;
+    font-weight: 400;
+     
+    color:  #6e8942;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* ABOUT PAGE */
+.about-heading {
+    font-weight: 700;
+    color:  #CADCAE;;
+}
+
+.about-hr-line {
+    width: 500px;
+    height: 3px;
+    border: px solid #6e8942;
+    background-color:  #CADCAE;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.about-content{
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #6e8942;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* Keep accordion background purple even when opened */
+.accordion-button {
+  background-color:  #CADCAE;
+  color: #fff;
+  font-weight: 900;
+  
+  border: #6e8942;
+}
+
+/* Remove Bootstrap's default background change */
+.accordion-button:not(.collapsed) {
+  background-color:  #CADCAE;;
+  color: #fff;
+  box-shadow: none;
+  font-weight: 900;
+}
+
+/* Remove default Bootstrap arrow */
+.accordion-button::after {
+  display: none;
+}
+
+/* Icon styling */
+.icon-right {
+  margin-left: auto;
+  font-size: 1rem;
+}
+
+/* Accordion body text styling */
+.accordion-body {
+  background-color: #fff !important;
+  color:  #6e8942;
+  padding: 1rem 1.5rem;
+  border-radius: none;
+  border:1px solid rgba(31, 94, 31, 0.532);
+}
+
+
+/* SKILLS CSS STYLING */
+.skills-heading {
+    font-weight: 700;
+    margin-top: 100px;
+    color:  #CADCAE;
+}
+
+.skills-hr-line {
+    width: 300px;
+    height: 3px;
+    background-color:  #CADCAE;;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.skills-content{
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #6e8942;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.skill-heading-1{
+    background-color:  #CADCAE;
+    color: #fff;
+    font-weight: 500px;
+}
+
+.card-header {
+    
+    background-color: #cadcae8e;
+    font-weight: 500;
+    border-radius: none;
+    border :2px solid black;
+}
+
+.card-body {
+    border-bottom: 2px solid  #CADCAE;;
+    background-color: #fff !important;
+    color: #6e8942;;
+      border:1px solid rgba(31, 94, 31, 0.532);
+}
+
+blockquote p {
+    font-size: 1.1rem;
+    color:  #CADCAE;;
+    line-height: 1.6;
+   color:  #6e8942;
+}
+
+figcaption , cite {
+    font-size: 0.9rem;
+    color:  #CADCAE;;
+    font-weight: 500;
+}
+
+
+/* DEVTOOLS CSS STYLING */
+.btn-outline-primary {
+    color:  #CADCAE;;
+    border-color:  #CADCAE;;
+    text-transform: uppercase;
+}
+
+.btn-outline-primary:hover {
+    background-color:  #CADCAE;;
+    color: #fff;
+    border-color:  #CADCAE
+}
+
+.table th {
+    background-color:  #CADCAE;;
+    color: #fff;
+    font-weight: 500;
+}
+
+
+
+/*navbar section*/
+.navbar-nav .nav-link {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: #f8f9fa; /* Light hover background */
+    color:  #CADCAE;; /* Change text color on hover */
+    border-radius: 5px; /* Slightly round the edges of the link */
+}
+
+.experience-heading{
+    
+    margin-top: 100px;
+    color:  #CADCAE;
+    font-weight: 700;
+    
+
+
+
+}
+
+.exb{
+    border: 2px solid #6e8942;
+}
+/* Ribbon style for the card */
+.ribbon-container {
+  position: relative;
+  width: 100%;
+  text-align: center;
+}
+
+.ribbon {
+  position: absolute;
+  top: -25px;
+  left: 5%;
+  transform: translateX(-50%);
+  background-color: #CADCAE ; /* Ribbon color */
+  color: white;
+  padding: 8px 20px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional shadow for better visibility */
+}
+
+.l-card-text{
+    color: #6e8942;
+}
+.table-bordered{
+    border:1px solid #6e8942;
+}
+
+.table td{
+    color:#6e8942;
+}
+
+/* Reset margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Container for the card */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Card styling */
+.card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Ribbon styling */
+
+/* Card body padding */
+.card-body {
+    padding: 20px;
+}
+
+/* Title styling */
+.card-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Text styling */
+.card-text {
+    font-size: 1rem;
+    color: #555;
+}
+
+.card-text small {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+/* Experience section headings */
+h6 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #444;
+    margin-top: 10px;
+}
+
+/* List styling for responsibilities and technologies */
+ul {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+/* Add some margin between card sections */
+.card-body h6 {
+    margin-top: 20px;
+}
+
+
+
+
+
+
+.about-hr-lines{
+ 
+    width:300px;
+    border: 3px solid #6e8942;
+
+}
